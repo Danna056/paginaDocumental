@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Guía de HTML y CSS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Guía de Referencia HTML y CSS</h1>
+<p>Práctica de Programación Web</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#html">HTML</a></li>
+<li><a href="#css">CSS</a></li>
+<li><a href="#propiedades">Propiedades</a></li>
+<li><a href="#extra">Extra</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section id="html">
+
+<h2>HTML</h2>
+
+<p>
+HTML (HyperText Markup Language) es el lenguaje estándar utilizado
+para crear páginas web. Permite estructurar contenido mediante etiquetas
+como títulos, párrafos, imágenes, enlaces y formularios.
+</p>
+
+<h3>Tabla de Etiquetas HTML</h3>
+
+<table>
+
+<thead>
+<tr>
+<th>Etiqueta</th>
+<th>Descripción</th>
+<th>Ejemplo</th>
+<th>Video</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>&lt;h1&gt;</td>
+<td>Título principal</td>
+<td>&lt;h1&gt;Título&lt;/h1&gt;</td>
+<td>Ver video</td>
+</tr>
+
+<tr>
+<td>&lt;p&gt;</td>
+<td>Párrafo</td>
+<td>&lt;p&gt;Texto&lt;/p&gt;</td>
+<td>No disponible</td>
+</tr>
+
+<tr>
+<td>&lt;a&gt;</td>
+<td>Crear enlaces</td>
+<td>&lt;a href="#"&gt;Link&lt;/a&gt;</td>
+<td>Ver video</td>
+</tr>
+
+<tr>
+<td>&lt;img&gt;</td>
+<td>Insertar imágenes</td>
+<td>&lt;img src="img.jpg"&gt;</td>
+<td>No disponible</td>
+</tr>
+
+<tr>
+<td>&lt;ul&gt;</td>
+<td>Lista desordenada</td>
+<td>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</td>
+<td>No disponible</td>
+</tr>
+
+<tr>
+<td>&lt;ol&gt;</td>
+<td>Lista ordenada</td>
+<td>&lt;ol&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ol&gt;</td>
+<td>No disponible</td>
+</tr>
+
+<tr>
+<td>&lt;table&gt;</td>
+<td>Crear tablas</td>
+<td>&lt;table&gt;&lt;/table&gt;</td>
+<td>No disponible</td>
+</tr>
+
+<tr>
+<td>&lt;form&gt;</td>
+<td>Crear formularios</td>
+<td>&lt;form&gt;&lt;/form&gt;</td>
+<td>No disponible</td>
+</tr>
+
+<tr>
+<td>&lt;input&gt;</td>
+<td>Campo de entrada</td>
+<td>&lt;input type="text"&gt;</td>
+<td>No disponible</td>
+</tr>
+
+<tr>
+<td>&lt;button&gt;</td>
+<td>Botón</td>
+<td>&lt;button&gt;Enviar&lt;/button&gt;</td>
+<td>No disponible</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+
+
+<section id="css">
+
+<h2>CSS</h2>
+
+<p>
+CSS (Cascading Style Sheets) es el lenguaje utilizado para dar
+estilo a las páginas web. Permite modificar colores, tamaños,
+espaciados, posiciones y diseño general.
+</p>
+
+<h3>Sintaxis de una regla CSS</h3>
+
+<pre>
+selector {
+  propiedad: valor;
+}
+</pre>
+
+<h3>Selectores simples</h3>
+
+<pre>
+p { color:red; }
+.clase { font-size:20px; }
+#id { background:blue; }
+</pre>
+
+<h3>Pseudoclases</h3>
+
+<pre>
+a:hover { color:red; }
+li:nth-child(2) { color:blue; }
+</pre>
+
+</section>
+
+
+
+<section id="propiedades">
+
+<h2>Propiedades CSS</h2>
+
+<table>
+
+<tr>
+<th>Propiedad</th>
+<th>Descripción</th>
+<th>Ejemplo</th>
+</tr>
+
+<tr>
+<td>color</td>
+<td>Color del texto</td>
+<td>color:red;</td>
+</tr>
+
+<tr>
+<td>background</td>
+<td>Color de fondo</td>
+<td>background:blue;</td>
+</tr>
+
+<tr>
+<td>font-size</td>
+<td>Tamaño del texto</td>
+<td>font-size:20px;</td>
+</tr>
+
+<tr>
+<td>margin</td>
+<td>Espacio exterior</td>
+<td>margin:10px;</td>
+</tr>
+
+<tr>
+<td>padding</td>
+<td>Espacio interior</td>
+<td>padding:10px;</td>
+</tr>
+
+<tr>
+<td>border</td>
+<td>Borde</td>
+<td>border:1px solid black;</td>
+</tr>
+
+<tr>
+<td>width</td>
+<td>Ancho</td>
+<td>width:200px;</td>
+</tr>
+
+<tr>
+<td>height</td>
+<td>Altura</td>
+<td>height:100px;</td>
+</tr>
+
+</table>
+
+</section>
+
+
+
+<section id="extra">
+
+<h2>Media Queries</h2>
+
+<p>
+Las media queries permiten adaptar el diseño según el tamaño
+de pantalla del dispositivo.
+</p>
+
+<pre>
+@media (max-width:768px){
+body{
+background:lightgray;
+}
+}
+</pre>
+
+</section>
+
+</main>
+
+<footer>
+<p>Proyecto de Programación Web</p>
+</footer>
+
+</body>
+</html>
